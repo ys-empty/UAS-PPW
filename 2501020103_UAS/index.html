@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Katalog digital Perpustakaan Kampus Universitas Maritim Raja Ali Haji.">
+  <title>Perpustakaan Kampus UMRAH | Katalog Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#beranda" aria-label="Perpustakaan Kampus UMRAH - Beranda">
+        <span class="brand-mark" aria-hidden="true">▤</span>
+        <span class="brand-copy"><strong>Perpustakaan Kampus UMRAH</strong><small>Katalog Digital Akademik</small></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Buka navigasi">☰</button>
+      <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a><a href="#koleksi">Koleksi</a><a href="#jadwal">Jadwal</a><a href="#tentang">Tentang</a>
+      </nav>
+      <a class="button button-small header-cta" href="#koleksi">Jelajahi Koleksi</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">UNIVERSITAS MARITIM RAJA ALI HAJI</span>
+          <h1>Perpustakaan <span>Kampus</span></h1>
+          <p>Temukan buku dan sumber digital yang mendukung perkuliahan.</p>
+          <div class="hero-actions">
+            <a class="button" href="#koleksi">Jelajahi Koleksi <span aria-hidden="true">→</span></a>
+            <a class="button button-outline" href="#jadwal">Lihat Jadwal</a>
+          </div>
+          <div class="hero-note"><span class="note-icon" aria-hidden="true">✦</span> Ruang belajar, referensi, dan literasi akademik.</div>
+        </div>
+        <div class="hero-visual">
+          <img src="assets/ruang-baca.png" alt="Ilustrasi ruang baca perpustakaan dengan rak buku dan meja belajar">
+          <div class="image-caption"><strong>Temukan referensimu</strong><span>Mulai dari satu buku, kembangkan ide baru.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section catalog-section" id="koleksi">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">JELAJAHI PERPUSTAKAAN</span>
+          <h2>Katalog &amp; Sumber Informasi</h2>
+          <p>Cari panduan layanan, koleksi buku ajar, maupun akses jurnal digital.</p>
+        </div>
+        <div class="catalog-panel">
+          <form class="search-form" id="catalog-search-form" role="search">
+            <label class="search-box" for="search-input"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Cari buku atau referensi..." autocomplete="off"></label>
+            <button class="button search-button" type="submit">Cari</button>
+          </form>
+          <div class="filter-row">
+            <div class="filter-group" role="group" aria-label="Filter kategori">
+              <button class="filter-btn active" type="button" data-filter="Semua" aria-pressed="true">Semua</button>
+              <button class="filter-btn" type="button" data-filter="Layanan" aria-pressed="false">Layanan</button>
+              <button class="filter-btn" type="button" data-filter="Koleksi" aria-pressed="false">Koleksi</button>
+              <button class="filter-btn" type="button" data-filter="Digital" aria-pressed="false">Digital</button>
+            </div>
+            <button class="reset-button" id="reset-filter-btn" type="button">↺ Reset</button>
+          </div>
+          <div class="cards-grid" id="cards-grid" aria-live="polite">
+            <article class="catalog-card" data-category="Layanan" data-title="Peminjaman buku" data-desc="Lihat panduan peminjaman dan pengembalian koleksi.">
+              <div class="card-top"><span class="card-icon orange" aria-hidden="true">▤</span><span class="category-pill">Layanan</span></div>
+              <h3>Peminjaman Buku</h3>
+              <p>Lihat panduan peminjaman dan pengembalian koleksi.</p>
+              <button class="detail-link" type="button" data-detail="peminjaman">Lihat Detail <span aria-hidden="true">→</span></button>
+            </article>
+            <article class="catalog-card" data-category="Koleksi" data-title="Buku teknologi web" data-desc="Temukan referensi HTML CSS JavaScript dan perancangan web.">
+              <div class="card-top"><span class="card-icon navy" aria-hidden="true">&lt;/&gt;</span><span class="category-pill">Koleksi</span></div>
+              <h3>Buku Teknologi Web</h3>
+              <p>Temukan referensi HTML, CSS, JavaScript, dan perancangan web.</p>
+              <button class="detail-link" type="button" data-detail="teknologi">Lihat Detail <span aria-hidden="true">→</span></button>
+            </article>
+            <article class="catalog-card" data-category="Digital" data-title="Referensi digital" data-desc="Dapatkan informasi akses e-book dan jurnal.">
+              <div class="card-top"><span class="card-icon orange" aria-hidden="true">↗</span><span class="category-pill">Digital</span></div>
+              <h3>Referensi Digital</h3>
+              <p>Dapatkan informasi akses e-book dan jurnal.</p>
+              <button class="detail-link" type="button" data-detail="digital">Lihat Detail <span aria-hidden="true">→</span></button>
+            </article>
+          </div>
+          <div class="empty-state" id="empty-state" hidden role="status">
+            <span class="empty-icon" aria-hidden="true">⌕</span><h3>Hasil pencarian tidak ditemukan</h3>
+            <p>Tidak ada kartu yang cocok dengan kata kunci atau kategori yang dipilih.</p>
+            <button class="button" id="show-all-btn" type="button">Tampilkan Semua</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section schedule-section" id="jadwal">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">INFORMASI PENGUNJUNG</span>
+          <h2>Jadwal Layanan</h2>
+          <p>Periksa waktu layanan sebelum berkunjung ke perpustakaan.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Layanan</th><th scope="col">Hari</th><th scope="col">Jam</th></tr></thead>
+            <tbody>
+              <tr><td>Peminjaman buku</td><td>Senin–Jumat</td><td>08.00–16.00</td></tr>
+              <tr><td>Pengembalian</td><td>Senin–Jumat</td><td>08.00–16.00</td></tr>
+              <tr><td>Konsultasi referensi</td><td>Rabu–Jumat</td><td>10.00–14.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="formulir">
+      <div class="container contact-panel">
+        <div class="contact-copy">
+          <span class="eyebrow">ADA YANG BISA KAMI BANTU?</span>
+          <h2>Sampaikan Kebutuhan Referensimu</h2>
+          <p>Belum menemukan buku yang kamu cari atau membutuhkan bantuan akses referensi digital? Kirim pertanyaan melalui formulir berikut.</p>
+          <div class="contact-tip"><span aria-hidden="true">i</span><p>Isi semua kolom agar pustakawan dapat memahami kebutuhan referensimu.</p></div>
+        </div>
+        <form class="interest-form" id="interest-form" novalidate>
+          <div class="form-success" id="form-success" hidden role="status">✓ Terima kasih! Formulir berhasil divalidasi dan permintaanmu tercatat pada halaman ini.</div>
+          <div class="form-grid">
+            <div class="form-field"><label for="form-nama">Nama</label><input id="form-nama" name="nama" type="text" placeholder="Masukkan nama lengkap"><small class="field-error" id="error-nama"></small></div>
+            <div class="form-field"><label for="form-email">Email</label><input id="form-email" name="email" type="email" placeholder="nama@email.com"><small class="field-error" id="error-email"></small></div>
+          </div>
+          <div class="form-field"><label for="form-topik">Topik</label><select id="form-topik" name="topik"><option value="">Pilih topik kebutuhan</option><option value="Peminjaman">Peminjaman</option><option value="Rekomendasi Buku">Rekomendasi Buku</option><option value="Akses Digital">Akses Digital</option></select><small class="field-error" id="error-topik"></small></div>
+          <div class="form-field"><label for="form-pesan">Pesan</label><textarea id="form-pesan" name="pesan" rows="4" placeholder="Tuliskan kebutuhan atau pertanyaanmu..."></textarea><small class="field-error" id="error-pesan"></small></div>
+          <button class="button submit-button" type="submit">Kirim Pesan <span aria-hidden="true">→</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="tentang">
+    <div class="container footer-grid">
+      <div class="footer-brand"><a class="brand brand-light" href="#beranda"><span class="brand-mark" aria-hidden="true">▤</span><span class="brand-copy"><strong>Perpustakaan Kampus UMRAH</strong><small>Katalog Digital Akademik</small></span></a><p>Pusat layanan literasi, koleksi buku ajar, dan referensi akademik Universitas Maritim Raja Ali Haji.</p></div>
+      <div><h3>Navigasi</h3><ul><li><a href="#beranda">Beranda</a></li><li><a href="#koleksi">Koleksi</a></li><li><a href="#jadwal">Jadwal Layanan</a></li><li><a href="#formulir">Formulir Minat</a></li></ul></div>
+      <div><h3>Kontak Perpustakaan</h3><ul><li>Jl. Raya Dompak, Tanjungpinang, Kepulauan Riau</li><li>perpustakaan@umrah.ac.id</li></ul></div>
+    </div>
+    <div class="container footer-bottom"><p>© 2026 Perpustakaan Kampus UMRAH. Seluruh hak cipta dilindungi.</p><a href="#beranda">Kembali ke atas ↑</a></div>
+  </footer>
+
+  <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head"><span class="category-pill" id="dialog-category">Informasi</span><button type="button" class="dialog-close" id="dialog-close" aria-label="Tutup detail">×</button></div>
+    <h2 id="dialog-title">Detail Informasi</h2><p id="dialog-description"></p><button class="button" type="button" id="dialog-ok">Tutup</button>
+  </dialog>
+</body>
+</html>
